@@ -138,8 +138,8 @@ Se tiene como objetivo analizar la información que acabos de modelar y obtener 
 ## Ejercicios adicionales 
 
 ### 1.	Filtro de Texto 
-*Agregue un filtro por país que permita buscar mientras usted escribe
-* Se importa el objeto  Smart Filter by  OKViz
+* Agregue un filtro por país que permita buscar mientras usted escribe
+* Se importa el objeto  Smart Filter by  OKViz https://okviz.com/smart-filter/
 * Se crea un nuevo objeto de tipo Smart Filter y con el campo country 
 * Aplique este filtro a todos con excepción del mapa y la tendencia del mundo
 
