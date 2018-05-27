@@ -116,7 +116,7 @@ Se tiene como objetivo analizar la información que acabos de modelar y obtener 
 * Genera una objeto que visualice el top de 10 países con menor población
 * Es necesario aplicar un filtro visual por el campo Country , eliminando los valores nulos 
 
-![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop17.png?raw=t
+![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop17.png?raw=true)
  
 
 ## 3. Análisis de tendencia por País Defina 
