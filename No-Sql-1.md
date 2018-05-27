@@ -109,7 +109,7 @@ Se tiene como objetivo analizar la información que acabos de modelar y obtener 
 * Generar un objeto que permita visualizar los valores de la población en un año o un rango de años específicos. 
 * Es necesario aplicar un filtro visual por el campo Country , eliminando los valores nulos 
 
-![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop16.png?raw=t
+![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop16.png?raw=true)
  
 ## 2. Ranking de Paises 
 * Genera una objeto que visualice el top de 10 países con mayor población
@@ -124,7 +124,7 @@ Se tiene como objetivo analizar la información que acabos de modelar y obtener 
 * Es necesario tener relación entre el mapa y este objeto, tal que si se selecciona un país del mapa se afecte el objeto. 
 * Es necesario aplicar un filtro visual por el campo Country , eliminando los valores nulos Filtre los valores nulos en 
 
-![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop18.png?raw=t
+![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop18.png?raw=true)
 
 ## 4. Tendencia población del mundo 
 * Generar un objetivo que permita visualizar la tendencia por años de la población
@@ -143,7 +143,7 @@ Se tiene como objetivo analizar la información que acabos de modelar y obtener 
 * Se crea un nuevo objeto de tipo Smart Filter y con el campo country 
 * Aplique este filtro a todos con excepción del mapa y la tendencia del mundo
 
-![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop19.png?raw=t
+![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop19.png?raw=true)
   
  
 ### 2. Identifique origen de valores nulos
