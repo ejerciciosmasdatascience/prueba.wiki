@@ -55,7 +55,7 @@ Ahora si procedemos a realizar la comparación de resultados
 **SQL**
 Select * from [SalesLT].[SalesOrderDetail]
 
-** MongoDB**
+**MongoDB**
 db.SalesOrderDetail.find({})
 
 ### Consulta 2 - Contar registros
@@ -75,7 +75,7 @@ select sum(orderqty) "total" , sum(unitprice) "precio"
 from [SalesLT].[SalesOrderDetail]
 
 
-** MongoDB**
+**MongoDB**
 db.SalesOrderDetail.aggregate( [
    {
  $group: {        _id: null,
