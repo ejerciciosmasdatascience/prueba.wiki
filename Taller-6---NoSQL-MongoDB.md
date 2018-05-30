@@ -14,14 +14,22 @@ Objetos :
 Comandos para las sentencias
 
 ## Comparación de sentencias entre SQL y MongoDB
-* WHERE	 $match 
-* GROUP BY	$group 
-* HAVING	$match 
-* SELECT	$project 
-* ORDER BY	$sort 
-* LIMIT	$limit 
-* COUNT()	$sum 
-* Join	$lookup
+* WHERE
+$match 
+* GROUP BY 
+$group  
+* HAVING
+$match 
+* SELECT
+$project 
+* ORDER BY
+$sort 
+* LIMIT
+$limit 
+* COUNT()
+$sum 
+* Join
+$lookup
  
 Ahora hagamos unas consultas, para poner en practica estos comandos , con unas tablas que ya habíamos manejado , las cuales son :
 
