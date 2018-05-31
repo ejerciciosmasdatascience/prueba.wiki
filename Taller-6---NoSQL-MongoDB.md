@@ -132,10 +132,11 @@ db.Product.distinct( "Name" )
 
 Vamos a usar a MongoDB, vamos a hacer unas consultas y a crear datos, como tambien hacer cambios para experimentar como responde una base de datos NoSQL
 
-## 1. Crear una collection con su nombre p.ej. amigo_de_wilson
-## 2. Agregar datos en la collection creada 
+### 1. Crear una collection con su nombre p.ej. amigo_de_wilson
 
-### 2.1 Se agrega un documento anidado
+### 2. Agregar datos en la collection creada 
+
+2.1 Se agrega un documento anidado
 db.amigo_de_wilson.insert(
     {
         nombre:"Julian",
@@ -149,7 +150,7 @@ db.amigo_de_wilson.insert(
     }
     );
 
-### 2.2 Es necesario adicionar otro campo con twitter, hagamoslo
+2.2 Es necesario adicionar otro campo con twitter, hagamoslo
 
  db.amigo_de_wilson.insert(
     {
@@ -183,7 +184,7 @@ db.amigo_de_wilson.insert(
 
 ## Reto 2
 ### 1. Visualice las collection migration, mortalidad, population 
-### 2. ¿cuanto es el numero de documentos de  migration, mortalidad, population ?
-### 3. Sume los valores de poblacion por region de migration, mortalidad, population
-### 4. Sumando la poblacion de las collections igration, mortalidad, population , ¿cual de estas tres tiene un valor mas alto cuando region/country name es World? 
-### 5. identifique las regiones/country name unicos en migration, mortalidad, population , ahora comparelos, ¿cuales tienen mas? ¿por que ? 
+### 2. ¿cuantos documentos hay en  migration, mortalidad, population ?
+### 3. Sume los valores de poblacion por region de las collection migration, mortalidad, population, ¿cual es la mayor?
+### 4. Sumando la poblacion de las collections migration, mortalidad, population , ¿cual de estas tres tiene un valor mas alto cuando la region/country name es World? 
+### 5. identifique las regiones/country name únicos en migration, mortalidad, population , ahora compárelos, ¿cuales tienen mas? ¿por que ? 
