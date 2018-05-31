@@ -126,5 +126,64 @@ db.Product.distinct( "Name" )
 
 
 
+***
+
+## Reto 1
+
+Vamos a usar a MongoDB, vamos a hacer unas consultas y a crear datos, como tambien hacer cambios para experimentar como responde una base de datos NoSQL
+
+## 1. Crear una collection con su nombre p.ej. amigo_de_wilson
+## 2. Agregar datos en la collection creada 
+
+### 2.1 Se agrega un documento anidado
+db.amigo_de_wilson.insert(
+    {
+        nombre:"Julian",
+        hobbyes:["viajar","leer","un buen vino", "futbol"],
+        sueldo: 109555,
+        amigos:
+        [
+            {nombre_amigo:"Wilson", ocupacion:"Presidente Compensar"},
+            {nombre_amigo:"Amigo de Wilson", ocupacion:"Vicepresidente compensar"}
+        ]
+    }
+    );
+
+### 2.2 Es necesario adicionar otro campo con twitter, hagamoslo
+
+ db.amigo_de_wilson.insert(
+    {
+        nombre:"Eduardo",
+        twitter: "@julian_grijalba",
+        sueldo: 70000,
+        hobbyes:["viajar","leer","un buen vino", "futbol"],
+        amigos:
+        [
+            {nombre_amigo:"Wilson", ocupacion:"Presidente Compensar"},
+            {nombre_amigo:"Amigo de Wilson", ocupacion:"Vicepresidente compensar"}
+        ]
+    }
+    );
+
+### 3. Eliminemos el primer registro buscandolo por el nombre
+
+ db.amigo_de_wilson.remove({'nombre':"Julian"})
+
+### 4. Agregue 10 a 15 documentados mas, en donde cada vez que agregue adicione un nuevo campo en documento
+### 5. Visualice el resultado
+### 6. Encuentre las personas que hay (nombre) que tienen al menos una letra "a"
+### 7. Cuente el número de documentos que hay ahora
+### 8. Sume el sueldo de todos los documentos que tiene 
+### 9. Encuentre el sueldo por persona
+### 10. Obtenga la lista de personas que hay (nombre) en la collection 
+### 11. Obtenga la lista de amigos que tiene en la collection
 
 
+***
+
+## Reto 2
+### 1. Visualice las collection migration, mortalidad, population 
+### 2. ¿cuanto es el numero de documentos de  migration, mortalidad, population ?
+### 3. Sume los valores de poblacion por region de migration, mortalidad, population
+### 4. Sumando la poblacion de las collections igration, mortalidad, population , ¿cual de estas tres tiene un valor mas alto cuando region/country name es World? 
+### 5. identifique las regiones/country name unicos en migration, mortalidad, population , ahora comparelos, ¿cuales tienen mas? ¿por que ? 
